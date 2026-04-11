@@ -56,7 +56,7 @@ export function useCurrency() {
     try {
       // Using exchange-api.com free tier (no key required)
       const response = await fetch(
-        "https://api.exchangerate-api.com/v4/latest/INR"
+        "https://api.exchangerate-api.com/v4/latest/INR",
       );
 
       if (response.ok) {

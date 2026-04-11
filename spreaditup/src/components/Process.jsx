@@ -2,7 +2,7 @@ import React from "react";
 import { PROCESS_STEPS } from "../data";
 import SectionHeader from "./ui/SectionHeader";
 
-function ProcessStep({ number, icon, title, description, delayClass }) {
+function ProcessStep({ number, title, description, delayClass }) {
   return (
     <div
       className={`reveal card ${delayClass}`}
@@ -35,24 +35,6 @@ function ProcessStep({ number, icon, title, description, delayClass }) {
           }}
         >
           {number}
-        </div>
-        <div
-          style={{
-            width: 56,
-            height: 56,
-            borderRadius: 16,
-            background: "rgba(255,255,255,.06)",
-            border: "1px solid rgba(255,255,255,.12)",
-            display: "flex",
-            alignItems: "center",
-            justifyContent: "center",
-            fontSize: 24,
-            position: "relative",
-            zIndex: 2,
-            boxShadow: "none",
-          }}
-        >
-          {icon}
         </div>
       </div>
       <h3

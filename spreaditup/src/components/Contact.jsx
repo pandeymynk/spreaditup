@@ -3,7 +3,7 @@ import { CONTACT_INFO } from "../data";
 import { useFormState } from "../hooks/useFormState";
 import FormInput from "./ui/FormInput";
 
-function ContactCard({ icon, label, sublabel, href }) {
+function ContactCard({ label, sublabel, href }) {
   return (
     <a
       href={href}
@@ -13,9 +13,7 @@ function ContactCard({ icon, label, sublabel, href }) {
         border: "1px solid var(--color-border)",
         borderRadius: 16,
         padding: "20px 22px",
-        display: "flex",
-        gap: 14,
-        alignItems: "center",
+        display: "block",
         textDecoration: "none",
         transition: "all .2s",
       }}
@@ -30,7 +28,6 @@ function ContactCard({ icon, label, sublabel, href }) {
         e.currentTarget.style.background = "var(--color-bg-card)";
       }}
     >
-      <span style={{ fontSize: 24 }}>{icon}</span>
       <div>
         <div
           style={{

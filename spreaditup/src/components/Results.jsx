@@ -51,7 +51,6 @@ export default function Results() {
         </div>
 
         <div className="reveal dashboard-panel dashboard-panel--results">
-          <span className="dashboard-panel-icon">📊</span>
           <div className="dashboard-panel-copy">
             <div className="dashboard-panel-title">
               Live Shared Dashboard — Always On

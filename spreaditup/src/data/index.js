@@ -43,7 +43,6 @@ export const HERO_STATS = [
 
 export const SERVICES = [
   {
-    emoji: "📱",
     accent: "#6366f1",
     title: "Social Media Management",
     description:
@@ -51,7 +50,6 @@ export const SERVICES = [
     tags: ["Instagram", "LinkedIn", "YouTube", "Facebook", "TikTok"],
   },
   {
-    emoji: "✂️",
     accent: "#06b6d4",
     title: "Video Production & Editing",
     description:
@@ -59,7 +57,6 @@ export const SERVICES = [
     tags: ["Reels", "Shorts", "Long-form", "Testimonials", "Tutorials"],
   },
   {
-    emoji: "🔁",
     accent: "#ec4899",
     title: "Content Multiplication",
     description:
@@ -67,7 +64,6 @@ export const SERVICES = [
     tags: ["Webinars", "Podcasts", "Blog Posts", "Live Streams"],
   },
   {
-    emoji: "📢",
     accent: "#f59e0b",
     title: "Paid Advertising",
     description:
@@ -75,7 +71,6 @@ export const SERVICES = [
     tags: ["Meta Ads", "Google Ads", "LinkedIn Ads", "Retargeting"],
   },
   {
-    emoji: "🎨",
     accent: "#8b5cf6",
     title: "Creative & Design",
     description:
@@ -83,7 +78,6 @@ export const SERVICES = [
     tags: ["Brand Design", "Ad Creatives", "Infographics", "Print Ready"],
   },
   {
-    emoji: "📍",
     accent: "#10b981",
     title: "Local Business Growth",
     description:
@@ -95,28 +89,24 @@ export const SERVICES = [
 export const PROCESS_STEPS = [
   {
     number: "01",
-    icon: "🔍",
     title: "Comprehensive Audit",
     description:
       "Complete analysis of your brand, audience, competitive landscape, and current performance. Detailed insights report delivered within Week 1 with clear action items.",
   },
   {
     number: "02",
-    icon: "🗺️",
     title: "Strategic Planning",
     description:
       "Customized content calendar, brand messaging framework, ad strategy, and 6-month growth roadmap — all finalized before we create a single asset.",
   },
   {
     number: "03",
-    icon: "🚀",
     title: "Full Execution",
     description:
       "Daily content creation, video production, platform publishing, and paid campaign launches. Everything coordinated across all channels with consistent quality and messaging.",
   },
   {
     number: "04",
-    icon: "📊",
     title: "Continuous Optimization",
     description:
       "Real-time analytics tracking, weekly performance reports, live dashboards, monthly strategy calls, and data-driven adjustments to maximize results and efficiency.",
@@ -236,24 +226,20 @@ export const PRICING_PLANS = [
 
 export const PRICING_NOTES = [
   {
-    icon: "📋",
     label: "Commitment",
     description:
       "Minimum 3-month engagement recommended for optimal results and strategy alignment.",
   },
   {
-    icon: "💳",
     label: "Billing",
     description: "Monthly retainer + separate ad spend budget managed by us.",
   },
   {
-    icon: "📢",
     label: "Recommended Ad Budget",
     description:
       "₹20,000–₹50,000/month (INR) or $240–$600/month (USD) for measurable paid results.",
   },
   {
-    icon: "📊",
     label: "Reporting & Transparency",
     description:
       "Real-time dashboard + weekly updates + monthly strategy review calls.",
@@ -262,42 +248,36 @@ export const PRICING_NOTES = [
 
 export const WHY_US_ITEMS = [
   {
-    icon: "🧠",
     accent: "#6366f1",
     title: "Deep Industry Expertise",
     description:
       "We specialize in your niche. Every strategy, every piece of content is built specifically for your audience — not generic templates recycled from a playbook.",
   },
   {
-    icon: "🔢",
     accent: "#06b6d4",
     title: "Content Multiplication",
     description:
       "One webinar, podcast, or video becomes 15+ assets across all platforms. Maximize your content ROI without proportional effort or spend.",
   },
   {
-    icon: "↔️",
     accent: "#ec4899",
     title: "Omnichannel Execution",
     description:
       "Social, ads, SEO, email, and offline — all coordinated under one strategy. No more disconnected campaigns or vendor chaos.",
   },
   {
-    icon: "👁️",
     accent: "#f59e0b",
     title: "Complete Transparency",
     description:
       "Live dashboards, weekly updates, monthly video reports. You track every metric in real-time — no surprises, full visibility.",
   },
   {
-    icon: "🛡️",
     accent: "#8b5cf6",
     title: "Low-Risk Engagement",
     description:
       "Start with a 1-month pilot at 50% discount. If we don't deliver results, walk away risk-free. Performance-backed agreements only.",
   },
   {
-    icon: "📞",
     accent: "#10b981",
     title: "One Dedicated Team",
     description:

@@ -179,7 +179,7 @@ function PricingCard({
   );
 }
 
-function NoteCard({ icon, label, description }) {
+function NoteCard({ label, description }) {
   return (
     <div
       className="pricing-note"
@@ -188,11 +188,8 @@ function NoteCard({ icon, label, description }) {
         border: "1px solid rgba(255,255,255,.1)",
         borderRadius: 14,
         padding: "24px 20px",
-        display: "flex",
-        gap: 14,
       }}
     >
-      <span style={{ fontSize: 20, flexShrink: 0, marginTop: 2 }}>{icon}</span>
       <div>
         <div
           style={{

@@ -2,13 +2,12 @@ import React from "react";
 import { SERVICES } from "../data";
 import SectionHeader from "./ui/SectionHeader";
 
-function ServiceCard({ emoji, accent, title, description, tags, delayClass }) {
+function ServiceCard({ accent, title, description, tags, delayClass }) {
   return (
     <div
       className={`reveal card card--hoverable service-card ${delayClass}`}
       style={{ "--service-accent": accent }}
     >
-      <div className="service-card-icon">{emoji}</div>
       <h3 className="service-card-title">{title}</h3>
       <p className="service-card-description">{description}</p>
       <div className="service-tags">
