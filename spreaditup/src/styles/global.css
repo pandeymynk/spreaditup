@@ -34,7 +34,8 @@
   --color-text-muted: #a0aec0; /* medium light gray */
   --color-text-faint: #718096; /* light gray for subtle text */
   --color-text-dim: #4a5568; /* dark gray */
-  --font-display: "Poppins", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-display:
+    "Poppins", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
 
   /* ── Gradients ── */
   --grad-gold: linear-gradient(135deg, #f59e0b, #fbbf24, #fcd34d);
@@ -2247,19 +2248,379 @@ ol {
     display: none !important;
   }
 }
-@media (max-width: 600px) {
-  :root {
-    --section-py: 64px;
+@media (max-width: 768px) {
+  /* Tablet adjustments */
+  .section-title {
+    font-size: clamp(24px, 4.5vw, 48px);
   }
+
   .btn--primary,
   .btn--outline {
+    padding: 14px 24px;
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 600px) {
+  :root {
+    --section-py: 48px;
+  }
+
+  * {
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  /* Container & Layout */
+  .container {
+    padding: 0 12px;
+  }
+
+  .section {
+    padding: var(--section-py) 16px;
+  }
+
+  /* Hero Section */
+  #hero {
+    padding: 80px 16px 60px !important;
+    min-height: auto;
+  }
+
+  /* Typography */
+  .section-title {
+    font-size: clamp(20px, 6vw, 32px);
+    margin-bottom: 12px;
+  }
+
+  .section-subtitle {
+    font-size: 14px;
+    line-height: 1.6;
+  }
+
+  .section-tag {
+    font-size: 8px;
+    letter-spacing: 1.8px;
+    margin-bottom: 8px;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-size: clamp(16px, 5vw, 28px) !important;
+  }
+
+  /* Buttons - Enhanced responsive */
+  .btn {
+    min-height: 44px;
+    padding: 11px 16px;
+    font-size: 12px;
+    letter-spacing: 0.8px;
+    gap: 6px;
+    border-radius: 10px;
+  }
+
+  .btn--primary {
     width: 100%;
+    padding: 12px 16px;
+    font-size: 13px;
+    min-height: 44px;
     justify-content: center;
   }
 
-  /* Mobile navbar improvements */
+  .btn--primary:active {
+    transform: scale(0.98);
+  }
+
+  .btn--outline {
+    width: 100%;
+    padding: 12px 16px;
+    font-size: 12px;
+    min-height: 44px;
+    justify-content: center;
+  }
+
+  .btn--sm {
+    padding: 8px 14px;
+    font-size: 11px;
+    min-height: 36px;
+  }
+
+  .btn--ghost-purple {
+    padding: 8px 14px;
+    font-size: 10px;
+    min-height: 40px;
+  }
+
+  /* Forms */
+  .form-label {
+    font-size: 10px;
+    margin-bottom: 6px;
+  }
+
+  .form-input {
+    padding: 11px 14px;
+    font-size: 16px;
+    min-height: 44px;
+    border-radius: 8px;
+  }
+
+  .form-input::placeholder {
+    font-size: 14px;
+  }
+
+  /* Navbar */
+  .nav-link {
+    font-size: 10px;
+    padding: 6px 0;
+  }
+
+  /* Cards & Layout */
+  .card {
+    border-radius: 14px;
+    padding: 16px;
+  }
+
+  .pricing-grid,
+  .pricing-notes {
+    grid-template-columns: 1fr !important;
+    gap: 12px;
+  }
+
+  .services-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .service-card {
+    min-height: 260px;
+    padding: 20px 16px;
+  }
+
+  .service-card-title {
+    font-size: 15px;
+    margin-bottom: 10px;
+  }
+
+  .service-card-description {
+    font-size: 13px;
+    margin-bottom: 14px;
+  }
+
+  /* FAQ */
+  .faq-item {
+    border-radius: 10px;
+  }
+
+  .faq-trigger {
+    padding: 14px 14px;
+    gap: 8px;
+  }
+
+  .faq-trigger-text {
+    font-size: 13px;
+  }
+
+  .faq-body {
+    padding: 4px 14px 14px;
+    font-size: 12.5px;
+  }
+
+  /* Tables */
+  .data-table {
+    font-size: 12px;
+  }
+
+  .data-table thead th {
+    padding: 10px 12px;
+    font-size: 9px;
+  }
+
+  .data-table tbody td {
+    padding: 10px 12px;
+  }
+
+  /* Tool Promo Section */
+  .tool-promo-copy h2 {
+    font-size: clamp(18px, 5.5vw, 28px);
+  }
+
+  .tool-promo-copy p {
+    font-size: 14px;
+    line-height: 1.6;
+  }
+
+  .tool-promo-bullets span {
+    font-size: 9px;
+    padding: 5px 9px;
+  }
+
+  /* Scroll Top Button */
+  .scroll-top-btn {
+    bottom: 14px;
+    right: 14px;
+    width: 40px;
+    height: 40px;
+    font-size: 16px;
+  }
+
+  /* Text & Prose */
+  .prose h2 {
+    font-size: 20px;
+    margin: 32px 0 12px;
+  }
+
+  .prose h3 {
+    font-size: 15px;
+    margin: 20px 0 8px;
+  }
+
+  .prose p {
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 14px;
+  }
+
+  .prose ul li {
+    font-size: 13.5px;
+  }
+
+  /* Stats */
+  .about-stats {
+    min-width: 120px;
+    gap: 10px;
+  }
+
+  .about-stat {
+    padding: 16px 12px;
+  }
+
+  .about-stat-val {
+    font-size: 26px;
+  }
+
+  /* Team Grid */
+  .team-grid {
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 12px;
+  }
+
+  .team-card {
+    padding: 16px 12px;
+  }
+
+  .team-avatar {
+    width: 52px;
+    height: 52px;
+    font-size: 22px;
+    margin-bottom: 10px;
+  }
+
+  .team-name {
+    font-size: 13px;
+  }
+
+  /* Contact Cards */
+  .contact-card {
+    padding: 16px;
+  }
+
+  /* Footer */
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  /* Result Cards */
+  .result-card {
+    padding: 18px 14px;
+    min-height: 140px;
+  }
+
+  .result-card-value {
+    font-size: clamp(24px, 4vw, 36px);
+  }
+
+  /* Dashboard Panel */
+  .dashboard-panel--results {
+    padding: 16px 14px;
+    gap: 12px;
+  }
+
+  .dashboard-panel-icon {
+    width: 36px;
+    height: 36px;
+    font-size: 14px;
+  }
+
+  .dashboard-panel-title {
+    font-size: 14px;
+  }
+
+  .dashboard-panel-text {
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 480px) {
+  :root {
+    --section-py: 40px;
+  }
+
   .container {
-    padding: 0 16px;
+    padding: 0 10px;
+  }
+
+  .section {
+    padding: 40px 10px;
+  }
+
+  .section-title {
+    font-size: clamp(18px, 5vw, 26px);
+    margin-bottom: 10px;
+  }
+
+  .section-subtitle {
+    font-size: 13px;
+  }
+
+  .btn {
+    padding: 10px 14px;
+    font-size: 11px;
+    min-height: 40px;
+  }
+
+  .btn--primary {
+    padding: 10px 14px;
+    font-size: 12px;
+    min-height: 40px;
+  }
+
+  .btn--outline {
+    padding: 10px 14px;
+    font-size: 11px;
+    min-height: 40px;
+  }
+
+  /* Extra small adjustments */
+  .form-input {
+    padding: 10px 12px;
+    font-size: 16px;
+    min-height: 40px;
+  }
+
+  .section-header {
+    margin-bottom: 32px;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-size: clamp(14px, 4vw, 24px) !important;
   }
 }
 
@@ -2663,4 +3024,171 @@ ol {
 
 .home-page .section-header-subtitle {
   color: rgba(255, 255, 255, 0.86) !important;
+}
+
+/* ─── ADDITIONAL MOBILE RESPONSIVE ENHANCEMENTS ───── */
+@media (max-width: 600px) {
+  .section-header {
+    margin-bottom: 40px;
+  }
+
+  /* Better spacing for small screens */
+  .section-header .section-tag {
+    margin-bottom: 8px;
+  }
+
+  .section-header .section-title {
+    margin-bottom: 10px;
+  }
+
+  .section-header .section-subtitle {
+    max-width: 100%;
+  }
+
+  /* Input field groups */
+  .roi-field {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  .roi-field-grid {
+    gap: 10px;
+  }
+
+  /* Improved button groups */
+  .tool-promo-actions {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 8px !important;
+  }
+
+  .tool-promo-actions .btn {
+    width: 100% !important;
+    min-height: 40px;
+  }
+
+  /* Better spacing for promo section on mobile */
+  .tool-promo-shell {
+    gap: 16px;
+  }
+
+  /* Pricing badge on mobile */
+  .pricing-popular-badge {
+    top: -10px;
+    font-size: 8px;
+    padding: 4px 12px;
+  }
+
+  /* Case card results grid */
+  .case-results {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 8px;
+  }
+
+  .case-result-item {
+    padding: 10px 8px;
+  }
+
+  .case-result-val {
+    font-size: 18px;
+  }
+
+  .case-result-label {
+    font-size: 9px;
+  }
+
+  /* About stats on mobile */
+  .about-stats {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+
+  /* Footer improvements */
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .footer-section h3 {
+    font-size: 14px;
+    margin-bottom: 12px;
+  }
+
+  .footer-links li {
+    margin-bottom: 8px;
+  }
+
+  .footer-links a {
+    font-size: 13px;
+  }
+
+  /* Improved contact info display */
+  .contact-info-item {
+    margin-bottom: 16px;
+  }
+
+  .contact-info-item h4 {
+    font-size: 13px;
+    margin-bottom: 6px;
+  }
+
+  .contact-info-item p {
+    font-size: 13px;
+  }
+
+  /* ROI improvements */
+  .roi-kpi-value {
+    font-size: clamp(14px, 3vw, 18px);
+  }
+
+  .roi-meta-card strong {
+    font-size: 14px;
+  }
+
+  /* Better touch targets for checkboxes and radio */
+  input[type="checkbox"],
+  input[type="radio"] {
+    width: 18px;
+    height: 18px;
+    cursor: pointer;
+  }
+}
+
+@media (max-width: 480px) {
+  /* Extra small screen optimizations */
+  .case-results {
+    grid-template-columns: 1fr;
+  }
+
+  .about-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .team-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+
+  .pricing-grid {
+    grid-template-columns: 1fr !important;
+  }
+
+  .results-grid {
+    grid-template-columns: 1fr;
+  }
+
+  /* Tighter spacing on very small screens */
+  .section-header {
+    margin-bottom: 28px;
+  }
+
+  /* Make text smaller but readable on tiny screens */
+  .prose p {
+    font-size: 13.5px;
+  }
+
+  .prose ul li {
+    font-size: 13px;
+  }
 }
