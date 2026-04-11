@@ -1257,9 +1257,13 @@ ol {
   align-items: center;
   gap: 8px;
   margin-bottom: 12px;
-  border: 1px solid rgba(255, 255, 255, 0.14);
+  border: 1px solid rgba(99, 102, 241, 0.2);
   border-radius: 12px;
-  background: rgba(255, 255, 255, 0.04);
+  background: linear-gradient(
+    135deg,
+    rgba(30, 27, 75, 0.4),
+    rgba(20, 15, 50, 0.6)
+  );
   padding: 10px 12px;
 }
 
@@ -1310,8 +1314,12 @@ ol {
 .roi-card {
   border-radius: 18px;
   padding: 24px;
-  border: 1px solid rgba(255, 255, 255, 0.12);
-  background: rgba(13, 9, 32, 0.78);
+  border: 1px solid rgba(99, 102, 241, 0.25);
+  background: linear-gradient(
+    135deg,
+    rgba(30, 27, 75, 0.6),
+    rgba(15, 10, 40, 0.8)
+  );
   backdrop-filter: blur(10px);
 }
 
@@ -1319,8 +1327,12 @@ ol {
   margin-bottom: 18px;
   padding: 14px 16px;
   border-radius: 14px;
-  border: 1px solid rgba(255, 255, 255, 0.12);
-  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(99, 102, 241, 0.2);
+  background: linear-gradient(
+    135deg,
+    rgba(30, 27, 75, 0.4),
+    rgba(20, 15, 50, 0.6)
+  );
 }
 
 .roi-progress-meta {
@@ -1338,7 +1350,7 @@ ol {
 .roi-progress-track {
   height: 9px;
   border-radius: 999px;
-  background: rgba(255, 255, 255, 0.08);
+  background: rgba(99, 102, 241, 0.1);
   overflow: hidden;
 }
 
