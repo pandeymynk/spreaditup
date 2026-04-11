@@ -38,7 +38,7 @@ function Logo() {
       aria-label="Spreaditup home"
     >
       <img
-        src="/logo.png"
+        src="/file-2.svg"
         alt="Spreaditup Logo"
         style={{
           height: "88px",
