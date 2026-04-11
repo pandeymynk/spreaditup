@@ -1,19 +1,34 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 100" width="400" height="100">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 120" width="500" height="120" preserveAspectRatio="xMidYMid meet">
   <defs>
     <style>
       @import url('https://fonts.googleapis.com/css2?family=Inter:wght@700;800;900&display=swap');
+      
+      .spreaditup-text {
+        font-family: 'Inter', sans-serif;
+        font-size: 80px;
+        font-weight: 900;
+        letter-spacing: -2px;
+        fill: #FFFFFF;
+      }
+      
+      .spreaditup-accent {
+        fill: #6366f1;
+      }
     </style>
   </defs>
-  <!-- White text "Spread" -->
-  <text x="0" y="70" font-family="Inter, sans-serif" font-size="72" font-weight="800" fill="#FFFFFF" letter-spacing="-2">
+  
+  <!-- "Spread" in white -->
+  <text x="10" y="95" class="spreaditup-text">
     Spread
   </text>
-  <!-- Purple "it" -->
-  <text x="250" y="70" font-family="Inter, sans-serif" font-size="72" font-weight="800" fill="#6366f1" letter-spacing="-2">
+  
+  <!-- "it" in purple -->
+  <text x="310" y="95" class="spreaditup-text spreaditup-accent">
     it
   </text>
-  <!-- Arrow up in purple -->
-  <text x="340" y="65" font-family="Arial, sans-serif" font-size="48" font-weight="bold" fill="#6366f1">
+  
+  <!-- Purple arrow up decoration -->
+  <text x="420" y="75" class="spreaditup-text spreaditup-accent" font-size="60">
     ↑
   </text>
 </svg>
