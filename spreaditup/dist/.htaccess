@@ -1,0 +1,6 @@
+# React Router — redirect all routes to index.html
+# Required for cPanel / shared hosting
+Options -MultiViews
+RewriteEngine On
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteRule ^ index.html [QSA,L]

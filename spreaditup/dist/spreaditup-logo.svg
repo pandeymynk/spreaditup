@@ -1,0 +1,40 @@
+<svg viewBox="0 0 680 220" xmlns="http://www.w3.org/2000/svg" width="680" height="220">
+
+  <!-- Background -->
+  <rect width="680" height="220" rx="18" fill="#050E1C"/>
+
+  <!-- Signal rings (pulse emanating from hub) -->
+  <circle cx="105" cy="100" r="28" fill="none" stroke="#FF1A6C" stroke-width="0.8" opacity="0.2"/>
+  <circle cx="105" cy="100" r="46" fill="none" stroke="#FF1A6C" stroke-width="0.8" opacity="0.1"/>
+  <circle cx="105" cy="100" r="64" fill="none" stroke="#FF1A6C" stroke-width="0.6" opacity="0.06"/>
+
+  <!-- Right chevron (hot magenta) -->
+  <path d="M126,75 L150,100 L126,125" fill="none" stroke="#FF1A6C" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Left chevron (hot magenta) -->
+  <path d="M84,75 L60,100 L84,125" fill="none" stroke="#FF1A6C" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Up chevron (neon lime) -->
+  <path d="M80,76 L105,52 L130,76" fill="none" stroke="#C3FF00" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Down chevron (neon lime) -->
+  <path d="M80,124 L105,148 L130,124" fill="none" stroke="#C3FF00" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Central hub: magenta ring + navy core -->
+  <circle cx="105" cy="100" r="15" fill="#FF1A6C"/>
+  <circle cx="105" cy="100" r="8" fill="#050E1C"/>
+
+  <!-- Divider line -->
+  <line x1="170" y1="56" x2="170" y2="170" stroke="#0D1E30" stroke-width="1"/>
+
+  <!-- Wordmark: "spreadit" white + "up" neon lime -->
+  <text font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="60" font-weight="300" letter-spacing="-2">
+    <tspan x="180" y="112" fill="#FFFFFF">spreadit</tspan><tspan fill="#C3FF00">up</tspan>
+  </text>
+
+  <!-- Tagline -->
+  <text x="181" y="154"
+    font-family="'Helvetica Neue', Helvetica, Arial, sans-serif"
+    font-size="10"
+    font-weight="500"
+    fill="#2B4D6E"
+    letter-spacing="4.5">DIGITAL MARKETING AGENCY</text>
+
+</svg>

@@ -1,77 +1,250 @@
-import React from 'react';
-import { HERO_STATS } from '../data';
-
-function StatPill({ value, label }) {
-  return (
-    <div style={{
-      background: 'linear-gradient(135deg,rgba(124,58,237,.15),rgba(91,33,182,.07))',
-      border: '1px solid rgba(124,58,237,.25)',
-      borderRadius: 'var(--radius-md)',
-      padding: '18px 8px',
-      textAlign: 'center',
-    }}>
-      <div className="grad-gold" style={{ fontSize: 28, fontWeight: 900, lineHeight: 1 }}>{value}</div>
-      <div style={{ fontSize: 10, color: 'var(--color-text-faint)', fontWeight: 800, textTransform: 'uppercase', letterSpacing: '1px', marginTop: 6 }}>
-        {label}
-      </div>
-    </div>
-  );
-}
+import React from "react";
+import { Link } from "react-router-dom";
+import { HERO_STATS } from "../data";
 
 export default function Hero() {
   return (
     <section
       id="hero"
-      className="bg-grid"
-      style={{ minHeight: '100vh', display: 'flex', alignItems: 'center', position: 'relative', overflow: 'hidden', padding: '120px 24px 80px', background: 'var(--grad-hero)' }}
+      style={{
+        minHeight: "100vh",
+        display: "flex",
+        alignItems: "center",
+        justifyContent: "center",
+        position: "relative",
+        overflow: "hidden",
+        padding: "120px 24px 90px",
+        background:
+          "radial-gradient(circle at center, rgba(123, 14, 255, 0.28) 0%, rgba(48, 0, 86, 0.24) 22%, rgba(7, 2, 18, 0.94) 52%, #020103 100%)",
+        color: "#fff",
+      }}
     >
-      <div className="orb" style={{ width: 560, height: 560, background: 'rgba(124,58,237,.2)', top: -100, left: -80 }} />
-      <div className="orb" style={{ width: 400, height: 400, background: 'rgba(212,160,23,.1)', top: 100, right: -60 }} />
-      <div className="orb" style={{ width: 320, height: 320, background: 'rgba(91,33,182,.18)', bottom: 20, left: '46%' }} />
+      <div
+        style={{
+          position: "absolute",
+          inset: 0,
+          backgroundImage:
+            "radial-gradient(rgba(255,255,255,.9) 0.9px, transparent 0.9px)",
+          backgroundSize: "36px 36px",
+          opacity: 0.24,
+          pointerEvents: "none",
+        }}
+      />
+      {/* Full logo with website background */}
+      <svg
+        style={{
+          position: "absolute",
+          width: "100%",
+          height: "100%",
+          top: 0,
+          left: 0,
+          opacity: 0.3,
+          zIndex: 0,
+        }}
+        viewBox="0 0 680 690"
+        xmlns="http://www.w3.org/2000/svg"
+        preserveAspectRatio="xMidYMid slice"
+      >
+        <defs>
+          <radialGradient id="bgGlow" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stopColor="#5B21B6" stopOpacity="0.85" />
+            <stop offset="55%" stopColor="#2D1B69" stopOpacity="0.6" />
+            <stop offset="100%" stopColor="#0a0a1a" stopOpacity="1" />
+          </radialGradient>
+          <linearGradient id="logoGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stopColor="#8B5CF6" />
+            <stop offset="100%" stopColor="#EC4899" />
+          </linearGradient>
+          <pattern
+            id="dots"
+            x="0"
+            y="0"
+            width="30"
+            height="30"
+            patternUnits="userSpaceOnUse"
+          >
+            <circle cx="15" cy="15" r="0.7" fill="white" opacity="0.07" />
+          </pattern>
+        </defs>
 
-      <div style={{ maxWidth: 920, margin: '0 auto', textAlign: 'center', position: 'relative', zIndex: 2, width: '100%' }}>
+        {/* Dark space background */}
+        <rect width="680" height="690" fill="#090918" />
+        <rect width="680" height="690" fill="url(#bgGlow)" />
 
-        {/* Badge */}
-        <div className="anim-fade-down"
-          style={{ display: 'inline-flex', alignItems: 'center', gap: 8, padding: '9px 20px', borderRadius: 'var(--radius-full)', background: 'rgba(180,158,255,.1)', border: '1px solid rgba(180,158,255,.22)', color: 'var(--color-purple-light)', fontSize: 10, fontWeight: 900, letterSpacing: '3px', textTransform: 'uppercase', marginBottom: 36 }}>
-          ⚡ Full-Stack Digital Marketing · Results in 90 Days
+        {/* Stars scattered - sample stars */}
+        <circle cx="45" cy="30" r="1" opacity="0.5" fill="white" />
+        <circle cx="120" cy="80" r="1.2" opacity="0.4" fill="white" />
+        <circle cx="200" cy="25" r="0.8" opacity="0.6" fill="white" />
+        <circle cx="300" cy="55" r="1" opacity="0.5" fill="white" />
+        <circle cx="400" cy="15" r="1.2" opacity="0.3" fill="white" />
+        <circle cx="500" cy="70" r="0.8" opacity="0.6" fill="white" />
+        <circle cx="590" cy="35" r="1" opacity="0.4" fill="white" />
+        <circle cx="640" cy="90" r="1.2" opacity="0.5" fill="white" />
+        <circle cx="660" cy="180" r="0.8" opacity="0.3" fill="white" />
+        <circle cx="25" cy="200" r="1" opacity="0.5" fill="white" />
+
+        {/* Dot grid pattern */}
+        <rect width="680" height="690" fill="url(#dots)" />
+
+        {/* Diamond logo with gradient */}
+        <path
+          d="M340,178 L502,340 L340,502 L178,340 Z"
+          fill="none"
+          stroke="url(#logoGrad)"
+          strokeWidth="22"
+          strokeLinejoin="round"
+        />
+        <path
+          d="M340,220 L460,340 L340,460 L220,340 Z"
+          fill="none"
+          stroke="url(#logoGrad)"
+          strokeWidth="1.5"
+          strokeLinejoin="round"
+          opacity="0.5"
+        />
+
+        {/* Center circle */}
+        <circle
+          cx="340"
+          cy="340"
+          r="52"
+          fill="none"
+          stroke="url(#logoGrad)"
+          strokeWidth="22"
+        />
+        <circle
+          cx="340"
+          cy="340"
+          r="28"
+          fill="none"
+          stroke="url(#logoGrad)"
+          strokeWidth="1.5"
+          opacity="0.5"
+        />
+      </svg>
+      <div
+        style={{
+          maxWidth: 920,
+          margin: "0 auto",
+          textAlign: "center",
+          position: "relative",
+          zIndex: 2,
+          width: "100%",
+        }}
+      >
+        {/* Tagline */}
+        <div
+          style={{
+            fontSize: "clamp(10px, 1.6vw, 12px)",
+            color: "rgba(255,255,255,.72)",
+            fontWeight: 600,
+            letterSpacing: "2.2px",
+            textTransform: "uppercase",
+            marginBottom: 14,
+          }}
+        >
+          Performance Marketing For Measurable Growth
         </div>
 
-        {/* H1 */}
-        <h1 className="anim-fade-up"
-          style={{ fontSize: 'clamp(3.2rem,9vw,98px)', fontWeight: 900, letterSpacing: '-3px', lineHeight: .9, textTransform: 'uppercase', color: '#fff', marginBottom: 30 }}>
-          Create Once.<br />
-          <span className="grad-gold">Dominate</span><br />
-          <span style={{ color: 'rgba(237,233,255,.2)', fontSize: '.62em' }}>Everywhere.</span>
+        {/* Main Headline */}
+        <h1
+          style={{
+            fontFamily: "var(--font-display)",
+            fontSize: "clamp(2.2rem, 5.8vw, 66px)",
+            fontWeight: 600,
+            letterSpacing: "-0.25px",
+            lineHeight: 1.08,
+            textTransform: "uppercase",
+            color: "#f8f4ff",
+            marginBottom: 24,
+            maxWidth: 980,
+            margin: "0 auto 24px",
+            textShadow: "0 0 30px rgba(198, 69, 255, 0.14)",
+          }}
+        >
+          Full Stack Digital
+          <br />
+          Marketing
+          <br />
+          Designed To Grow Your
+          <br />
+          Brand
         </h1>
 
-        {/* Subheadline */}
-        <p className="anim-fade-up delay-2"
-          style={{ color: 'var(--color-text-muted)', fontSize: 18, maxWidth: 620, margin: '0 auto 46px', lineHeight: 1.8, fontWeight: 400 }}>
-          We turn your brand into a content machine — social media, paid ads, video production, SEO & offline — all under{' '}
-          <strong style={{ color: 'var(--color-text-strong)', fontWeight: 700 }}>one retainer</strong>, one dashboard, one dedicated team.
+        {/* Social Proof */}
+        <p
+          style={{
+            fontSize: "clamp(15px, 2vw, 18px)",
+            color: "rgba(255,255,255,.88)",
+            margin: "0 auto 36px",
+            lineHeight: 1.6,
+            maxWidth: 680,
+            fontWeight: 400,
+          }}
+        >
+          Trusted by 4,500+ brands with an average 80% campaign success rate.*
         </p>
 
-        {/* Stats */}
-        <div className="anim-fade-up delay-3"
-          style={{ display: 'grid', gridTemplateColumns: 'repeat(4,1fr)', gap: 12, maxWidth: 680, margin: '0 auto 46px' }}>
-          {HERO_STATS.map((s) => <StatPill key={s.label} {...s} />)}
+        <div
+          style={{
+            marginBottom: 24,
+            display: "flex",
+            justifyContent: "center",
+            gap: 10,
+            flexWrap: "wrap",
+          }}
+        >
+          {/* CTA Button */}
+          <button
+            className="btn btn--primary"
+            onClick={() =>
+              document
+                .getElementById("contact")
+                ?.scrollIntoView({ behavior: "smooth" })
+            }
+            style={{
+              background:
+                "linear-gradient(90deg, #35b7ff 0%, #8e35ff 52%, #ff6ca8 100%)",
+              color: "#fff",
+              boxShadow: "0 14px 34px rgba(82, 106, 255, 0.35)",
+              borderRadius: 999,
+              paddingLeft: 22,
+              paddingRight: 22,
+              paddingTop: 14,
+              paddingBottom: 14,
+              fontSize: 12,
+              letterSpacing: "1.2px",
+            }}
+          >
+            START GROWING →
+          </button>
+
+          <Link
+            to="/roi-calculator"
+            className="btn btn--outline"
+            style={{ borderRadius: 999, padding: "14px 22px", fontSize: 12 }}
+          >
+            TRY ROI CALCULATOR
+          </Link>
         </div>
 
-        {/* CTAs */}
-        <div className="anim-fade-up delay-4" style={{ display: 'flex', gap: 14, justifyContent: 'center', flexWrap: 'wrap', marginBottom: 44 }}>
-          <button className="btn btn--primary" onClick={() => document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' })}>
-            📞 Book Free Strategy Call →
-          </button>
-          <button className="btn btn--outline" onClick={() => document.getElementById('services')?.scrollIntoView({ behavior: 'smooth' })}>
-            See Our Services
-          </button>
-        </div>
-
-        {/* Trust line */}
-        <div className="anim-fade-up delay-5" style={{ fontSize: 11, color: 'var(--color-text-dim)', fontWeight: 700, letterSpacing: '2.5px', textTransform: 'uppercase' }}>
-          Trusted by brands across EdTech · E-commerce · Healthcare · Real Estate
-        </div>
+        {/* Secondary text */}
+        <p
+          style={{
+            fontSize: 11.5,
+            color: "rgba(255,255,255,.62)",
+            fontWeight: 500,
+            lineHeight: 1.5,
+            maxWidth: 560,
+            margin: "0 auto",
+            letterSpacing: "0.1px",
+          }}
+        >
+          *Results vary by industry, offer, and budget. Every campaign is
+          tracked with transparent reporting.
+          <br />
+          <strong>Clear scope. No hidden fees. Data-backed decisions.</strong>
+        </p>
       </div>
     </section>
   );

@@ -36,19 +36,18 @@ function Logo() {
       aria-label="Spreaditup home"
     >
       <img
-        src="/spreaditup-logo.svg"
+        src="/logo.png"
         alt="Spreaditup Logo"
         style={{
-          height: "36px",
+          height: "44px",
           width: "auto",
-          filter: "drop-shadow(0 0 8px rgba(255, 26, 108, 0.3))",
         }}
       />
     </Link>
   );
 }
 
-function CompanyDropdown() {
+function CompanyDropdown({ linkColor }) {
   const [open, setOpen] = useState(false);
   const ref = useRef(null);
 
@@ -65,7 +64,12 @@ function CompanyDropdown() {
       <button
         className="nav-link"
         onClick={() => setOpen((o) => !o)}
-        style={{ display: "flex", alignItems: "center", gap: 4 }}
+        style={{
+          display: "flex",
+          alignItems: "center",
+          gap: 4,
+          color: linkColor,
+        }}
         aria-expanded={open}
       >
         Company
@@ -86,13 +90,14 @@ function CompanyDropdown() {
             position: "absolute",
             top: "calc(100% + 12px)",
             right: 0,
-            background: "#1C1836",
+            background: "rgba(10, 6, 24, 0.96)",
             border: "1px solid rgba(255,255,255,.12)",
             borderRadius: 14,
             padding: "8px",
             minWidth: 210,
-            boxShadow: "0 20px 48px rgba(0,0,0,.6)",
+            boxShadow: "0 10px 28px rgba(0,0,0,.34)",
             zIndex: 100,
+            backdropFilter: "blur(16px)",
           }}
         >
           {COMPANY_LINKS.map((item) => (
@@ -106,19 +111,19 @@ function CompanyDropdown() {
                 borderRadius: 8,
                 fontSize: 12.5,
                 fontWeight: 700,
-                color: "var(--color-text-muted)",
+                color: "rgba(255,255,255,.82)",
                 textDecoration: "none",
                 textTransform: "uppercase",
                 letterSpacing: "1px",
                 transition: "background .15s,color .15s",
               }}
               onMouseEnter={(e) => {
-                e.currentTarget.style.background = "rgba(124,58,237,.2)";
-                e.currentTarget.style.color = "var(--color-text)";
+                e.currentTarget.style.background = "rgba(99,102,241,.22)";
+                e.currentTarget.style.color = "#ffffff";
               }}
               onMouseLeave={(e) => {
                 e.currentTarget.style.background = "transparent";
-                e.currentTarget.style.color = "var(--color-text-muted)";
+                e.currentTarget.style.color = "rgba(255,255,255,.82)";
               }}
             >
               {item.label}
@@ -130,74 +135,54 @@ function CompanyDropdown() {
   );
 }
 
-function MobileMenu({ isHome, onClose }) {
+function MobileMenu({ onClose, isHome }) {
   const [companyOpen, setCompanyOpen] = useState(false);
+
   const go = (link) => {
-    if (isHome) scrollToSection(link);
+    scrollToSection(link);
     onClose();
   };
 
   return (
     <div
       style={{
-        background: "rgba(18,16,42,.98)",
+        background: "rgba(8, 4, 20, 0.96)",
         backdropFilter: "blur(20px)",
-        borderTop: "1px solid rgba(255,255,255,.09)",
+        borderTop: "1px solid rgba(255,255,255,.08)",
         padding: "24px",
         display: "flex",
         flexDirection: "column",
         gap: 2,
       }}
     >
-      {HOME_LINKS.map((link) =>
-        isHome ? (
-          <button
-            key={link}
-            onClick={() => go(link)}
-            style={{
-              background: "none",
-              border: "none",
-              color: "var(--color-text)",
-              fontSize: 16,
-              fontWeight: 800,
-              textTransform: "uppercase",
-              letterSpacing: "-0.5px",
-              cursor: "pointer",
-              textAlign: "left",
-              padding: "11px 0",
-              fontFamily: "Outfit,sans-serif",
-              borderBottom: "1px solid rgba(255,255,255,.06)",
-            }}
-          >
-            {link}
-          </button>
-        ) : (
-          <Link
-            key={link}
-            to="/"
-            onClick={onClose}
-            style={{
-              color: "var(--color-text)",
-              fontSize: 16,
-              fontWeight: 800,
-              textTransform: "uppercase",
-              letterSpacing: "-0.5px",
-              display: "block",
-              padding: "11px 0",
-              borderBottom: "1px solid rgba(255,255,255,.06)",
-              textDecoration: "none",
-            }}
-          >
-            {link}
-          </Link>
-        ),
-      )}
+      {HOME_LINKS.map((link) => (
+        <button
+          key={link}
+          onClick={() => go(link)}
+          style={{
+            background: "none",
+            border: "none",
+            color: "rgba(255,255,255,.88)",
+            fontSize: 16,
+            fontWeight: 800,
+            textTransform: "uppercase",
+            letterSpacing: "-0.5px",
+            cursor: "pointer",
+            textAlign: "left",
+            padding: "11px 0",
+            fontFamily: "Inter,sans-serif",
+            borderBottom: "1px solid rgba(255,255,255,.08)",
+          }}
+        >
+          {link}
+        </button>
+      ))}
       <button
         onClick={() => setCompanyOpen((o) => !o)}
         style={{
           background: "none",
           border: "none",
-          color: "var(--color-text)",
+          color: "rgba(255,255,255,.88)",
           fontSize: 16,
           fontWeight: 800,
           textTransform: "uppercase",
@@ -205,8 +190,8 @@ function MobileMenu({ isHome, onClose }) {
           cursor: "pointer",
           textAlign: "left",
           padding: "11px 0",
-          fontFamily: "Outfit,sans-serif",
-          borderBottom: "1px solid rgba(255,255,255,.06)",
+          fontFamily: "Inter,sans-serif",
+          borderBottom: "1px solid rgba(255,255,255,.08)",
           display: "flex",
           justifyContent: "space-between",
           alignItems: "center",
@@ -240,7 +225,7 @@ function MobileMenu({ isHome, onClose }) {
               to={item.path}
               onClick={onClose}
               style={{
-                color: "var(--color-text-muted)",
+                color: "rgba(255,255,255,.72)",
                 fontSize: 13.5,
                 fontWeight: 700,
                 textTransform: "uppercase",
@@ -255,6 +240,23 @@ function MobileMenu({ isHome, onClose }) {
           ))}
         </div>
       )}
+      <Link
+        to="/roi-calculator"
+        onClick={onClose}
+        style={{
+          color: "rgba(255,255,255,.9)",
+          fontSize: 13.5,
+          fontWeight: 700,
+          textTransform: "uppercase",
+          letterSpacing: "1px",
+          display: "block",
+          padding: "11px 0",
+          textDecoration: "none",
+          borderBottom: "1px solid rgba(255,255,255,.08)",
+        }}
+      >
+        ROI Calculator
+      </Link>
       <button
         onClick={() => {
           if (isHome) scrollToSection("Contact");
@@ -274,6 +276,8 @@ export default function Navbar() {
   const [open, setOpen] = useState(false);
   const { pathname } = useLocation();
   const isHome = pathname === "/";
+  const isScrolledNav = scrolled;
+  const navLinkColor = "rgba(255,255,255,.9)";
 
   return (
     <nav
@@ -285,10 +289,10 @@ export default function Navbar() {
         zIndex: 999,
         transition: "all 0.4s",
         padding: scrolled ? "10px 0" : "20px 0",
-        background: scrolled ? "rgba(18,16,42,.95)" : "transparent",
-        backdropFilter: scrolled ? "blur(20px)" : "none",
-        borderBottom: scrolled ? "1px solid rgba(255,255,255,.08)" : "none",
-        boxShadow: scrolled ? "var(--shadow-nav)" : "none",
+        background: isScrolledNav ? "rgba(8, 4, 20, 0.92)" : "transparent",
+        backdropFilter: isScrolledNav ? "blur(20px)" : "none",
+        borderBottom: isScrolledNav ? "1px solid rgba(255,255,255,.1)" : "none",
+        boxShadow: isScrolledNav ? "0 8px 20px rgba(0,0,0,.28)" : "none",
       }}
     >
       <div
@@ -319,6 +323,7 @@ export default function Navbar() {
                 key={link}
                 className="nav-link"
                 onClick={() => scrollToSection(link)}
+                style={{ color: navLinkColor }}
               >
                 {link}
               </button>
@@ -327,13 +332,16 @@ export default function Navbar() {
                 key={link}
                 to="/"
                 className="nav-link"
-                style={{ textDecoration: "none" }}
+                style={{
+                  textDecoration: "none",
+                  color: navLinkColor,
+                }}
               >
                 {link}
               </Link>
             ),
           )}
-          <CompanyDropdown />
+          <CompanyDropdown linkColor={navLinkColor} />
         </div>
         <div
           className="hide-mobile"
@@ -352,9 +360,9 @@ export default function Navbar() {
               gap: 6,
               padding: "6px 12px",
               borderRadius: 20,
-              background: "rgba(255,255,255,.06)",
-              border: "1px solid var(--color-border-mid)",
-              color: "var(--color-text-muted)",
+              background: "rgba(255,255,255,.08)",
+              border: "1px solid rgba(255,255,255,.14)",
+              color: "#fff",
               fontSize: 10.5,
               fontWeight: 700,
               textDecoration: "none",
@@ -363,18 +371,25 @@ export default function Navbar() {
               letterSpacing: "0.5px",
             }}
             onMouseEnter={(e) => {
-              e.currentTarget.style.background = "rgba(124,58,237,.2)";
-              e.currentTarget.style.borderColor = "rgba(124,58,237,.45)";
+              e.currentTarget.style.background = "rgba(255,255,255,.14)";
+              e.currentTarget.style.borderColor = "rgba(255,255,255,.25)";
               e.currentTarget.style.color = "#fff";
             }}
             onMouseLeave={(e) => {
-              e.currentTarget.style.background = "rgba(255,255,255,.06)";
-              e.currentTarget.style.borderColor = "var(--color-border-mid)";
-              e.currentTarget.style.color = "var(--color-text-muted)";
+              e.currentTarget.style.background = "rgba(255,255,255,.08)";
+              e.currentTarget.style.borderColor = "rgba(255,255,255,.14)";
+              e.currentTarget.style.color = "#fff";
             }}
           >
             <span>✉️</span>Email Us
           </a>
+          <Link
+            to="/roi-calculator"
+            className="btn btn--outline btn--sm"
+            style={{ minWidth: 118, justifyContent: "center" }}
+          >
+            ROI Tool
+          </Link>
           <button
             className="btn btn--primary btn--sm"
             onClick={() => (isHome ? scrollToSection("Contact") : null)}
@@ -389,7 +404,7 @@ export default function Navbar() {
           style={{
             background: "none",
             border: "none",
-            color: "var(--color-text)",
+            color: "#fff",
             fontSize: 26,
             cursor: "pointer",
             lineHeight: 1,
@@ -399,7 +414,7 @@ export default function Navbar() {
           {open ? "✕" : "☰"}
         </button>
       </div>
-      {open && <MobileMenu isHome={isHome} onClose={() => setOpen(false)} />}
+      {open && <MobileMenu onClose={() => setOpen(false)} isHome={isHome} />}
     </nav>
   );
 }
