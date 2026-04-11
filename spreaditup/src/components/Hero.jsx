@@ -182,7 +182,8 @@ export default function Hero() {
             fontWeight: 400,
           }}
         >
-          Trusted by 4,500+ brands with an average 80% campaign success rate.*
+          Growth-focused marketing for brands that want more. Trusted by 4,500+
+          brands with an average 80% campaign success rate.*
         </p>
 
         <div
