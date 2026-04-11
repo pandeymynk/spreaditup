@@ -176,7 +176,7 @@ export const PLATFORMS = [
 export const PRICING_PLANS = [
   {
     tier: "Starter",
-    price: "₹29,999",
+    priceINR: 29999,
     per: "/mo",
     isPopular: false,
     accentColor: "#06b6d4",
@@ -193,7 +193,7 @@ export const PRICING_PLANS = [
   },
   {
     tier: "Growth",
-    price: "₹59,999",
+    priceINR: 59999,
     per: "/mo",
     isPopular: true,
     accentColor: "#6366f1",
@@ -213,7 +213,7 @@ export const PRICING_PLANS = [
   },
   {
     tier: "Elite",
-    price: "₹99,999",
+    priceINR: 99999,
     per: "/mo",
     isPopular: false,
     accentColor: "#ec4899",
@@ -249,7 +249,8 @@ export const PRICING_NOTES = [
   {
     icon: "📢",
     label: "Recommended Ad Budget",
-    description: "₹20,000–₹50,000/month for measurable paid results.",
+    description:
+      "₹20,000–₹50,000/month (INR) or $240–$600/month (USD) for measurable paid results.",
   },
   {
     icon: "📊",

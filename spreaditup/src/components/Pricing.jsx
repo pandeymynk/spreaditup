@@ -1,10 +1,11 @@
 import React from "react";
 import { PRICING_PLANS, PRICING_NOTES } from "../data";
+import { useCurrency, convertPrice } from "../hooks/useCurrency";
 import SectionHeader from "./ui/SectionHeader";
 
 function PricingCard({
   tier,
-  price,
+  priceDisplay,
   per,
   isPopular,
   accentColor,
@@ -70,7 +71,7 @@ function PricingCard({
             lineHeight: 1,
           }}
         >
-          {price}
+          {priceDisplay}
         </span>
         <span
           style={{
@@ -221,6 +222,8 @@ function NoteCard({ icon, label, description }) {
 const DELAY_CLASSES = ["reveal-delay-1", "reveal-delay-2", "reveal-delay-3"];
 
 export default function Pricing() {
+  const currency = useCurrency();
+
   return (
     <section id="pricing" className="section section-pricing">
       <div className="container">
@@ -239,13 +242,17 @@ export default function Pricing() {
             align="center"
           />
           <div className="pricing-grid">
-            {PRICING_PLANS.map((plan, i) => (
-              <PricingCard
-                key={plan.tier}
-                {...plan}
-                delayClass={DELAY_CLASSES[i] || ""}
-              />
-            ))}
+            {PRICING_PLANS.map((plan, i) => {
+              const converted = convertPrice(plan.priceINR, currency);
+              return (
+                <PricingCard
+                  key={plan.tier}
+                  {...plan}
+                  priceDisplay={converted.display}
+                  delayClass={DELAY_CLASSES[i] || ""}
+                />
+              );
+            })}
           </div>
           <div className="reveal pricing-notes">
             {PRICING_NOTES.map((note) => (
