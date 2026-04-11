@@ -11,6 +11,7 @@ import Hero from "./components/Hero";
 import ToolPromo from "./components/ToolPromo";
 import Services from "./components/Services";
 import Process from "./components/Process";
+import Results from "./components/Results";
 import Pricing from "./components/Pricing";
 import WhyUs from "./components/WhyUs";
 import FAQ from "./components/FAQ";
@@ -32,8 +33,9 @@ function HomePage() {
       <ToolPromo />
       <Services />
       <Process />
-      <WhyUs />
+      <Results />
       <Pricing />
+      <WhyUs />
       <FAQ />
       <Contact />
     </main>
