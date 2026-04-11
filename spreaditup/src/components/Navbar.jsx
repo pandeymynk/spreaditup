@@ -38,12 +38,15 @@ function Logo() {
       aria-label="Spreaditup home"
     >
       <img
-        src="/file-2.svg"
+        src="/logo.svg"
         alt="Spreaditup Logo"
         style={{
-          height: "88px",
+          height: "70px",
           width: "auto",
           objectFit: "contain",
+          display: "block",
+          filter:
+            "drop-shadow(0 0 10px rgba(124, 77, 255, 0.35)) drop-shadow(0 0 2px rgba(255, 255, 255, 0.16))",
         }}
       />
     </Link>

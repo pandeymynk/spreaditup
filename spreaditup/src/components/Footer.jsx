@@ -15,11 +15,14 @@ function Logo() {
       }}
     >
       <img
-        src="/logo.png"
+        src="/logo.svg"
         alt="Spreaditup Logo"
         style={{
-          height: "48px",
+          height: "50px",
           width: "auto",
+          display: "block",
+          filter:
+            "drop-shadow(0 0 10px rgba(124, 77, 255, 0.3)) drop-shadow(0 0 2px rgba(255, 255, 255, 0.14))",
         }}
       />
     </Link>
