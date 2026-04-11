@@ -1068,14 +1068,14 @@ ol {
 
 .tool-promo-visual {
   border-radius: 16px;
-  border: 1px solid rgba(255, 255, 255, 0.16);
+  border: 1px solid rgba(99, 102, 241, 0.2);
   background: linear-gradient(
     160deg,
-    rgba(14, 18, 44, 0.8),
-    rgba(7, 4, 20, 0.9)
+    rgba(30, 27, 75, 0.6),
+    rgba(15, 10, 40, 0.8)
   );
   padding: 16px;
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08);
+  box-shadow: inset 0 1px 0 rgba(99, 102, 241, 0.15);
 }
 
 .tool-promo-visual-head {
@@ -1144,7 +1144,7 @@ ol {
   display: block;
   height: 7px;
   border-radius: 999px;
-  background: linear-gradient(90deg, #35b7ff, #8e35ff, #ff6ca8);
+  background: linear-gradient(90deg, #6366f1, #8b5cf6, #ec4899);
 }
 
 .tool-promo-actions {
@@ -1161,27 +1161,27 @@ ol {
 }
 
 .tool-promo-actions .btn--primary {
-  background: linear-gradient(90deg, #35b7ff 0%, #8e35ff 52%, #ff6ca8 100%);
+  background: linear-gradient(90deg, #6366f1 0%, #8b5cf6 52%, #ec4899 100%);
   color: #fff;
-  border: 1px solid rgba(255, 255, 255, 0.2);
-  box-shadow: 0 14px 30px rgba(82, 106, 255, 0.3);
+  border: 1px solid rgba(99, 102, 241, 0.4);
+  box-shadow: 0 14px 30px rgba(99, 102, 241, 0.3);
 }
 
 .tool-promo-actions .btn--primary:hover {
   transform: translateY(-2px);
-  box-shadow: 0 16px 34px rgba(82, 106, 255, 0.36);
+  box-shadow: 0 16px 34px rgba(99, 102, 241, 0.4);
 }
 
 .tool-promo-actions .btn--outline {
   color: rgba(255, 255, 255, 0.95);
-  border-color: rgba(255, 255, 255, 0.28);
-  background: rgba(255, 255, 255, 0.06);
+  border-color: rgba(99, 102, 241, 0.25);
+  background: rgba(99, 102, 241, 0.08);
 }
 
 .tool-promo-actions .btn--outline:hover {
   color: #fff;
-  border-color: rgba(255, 255, 255, 0.44);
-  background: rgba(255, 255, 255, 0.14);
+  border-color: rgba(99, 102, 241, 0.4);
+  background: rgba(99, 102, 241, 0.15);
 }
 
 /* ─── ROI CALCULATOR ───────────────────────────────────────────────────── */
