@@ -39,8 +39,9 @@ function Logo() {
         src="/logo.png"
         alt="Spreaditup Logo"
         style={{
-          height: "72px",
+          height: "80px",
           width: "auto",
+          marginRight: 8,
         }}
       />
     </Link>
@@ -288,11 +289,11 @@ export default function Navbar() {
         right: 0,
         zIndex: 999,
         transition: "all 0.4s",
-        padding: scrolled ? "10px 0" : "20px 0",
-        background: isScrolledNav ? "rgba(8, 4, 20, 0.92)" : "transparent",
-        backdropFilter: isScrolledNav ? "blur(20px)" : "none",
-        borderBottom: isScrolledNav ? "1px solid rgba(255,255,255,.1)" : "none",
-        boxShadow: isScrolledNav ? "0 8px 20px rgba(0,0,0,.28)" : "none",
+        padding: scrolled ? "14px 0" : "28px 0",
+        background: isScrolledNav ? "rgba(8, 4, 20, 0.85)" : "transparent",
+        backdropFilter: isScrolledNav ? "blur(12px)" : "none",
+        borderBottom: isScrolledNav ? "1px solid rgba(255,255,255,.08)" : "none",
+        boxShadow: isScrolledNav ? "0 4px 12px rgba(0,0,0,.16)" : "none",
       }}
     >
       <div
@@ -311,10 +312,10 @@ export default function Navbar() {
           className="hide-mobile"
           style={{
             display: "flex",
-            gap: 26,
+            gap: 32,
             alignItems: "center",
             justifyContent: "flex-start",
-            marginLeft: 24,
+            marginLeft: 32,
           }}
         >
           {HOME_LINKS.map((link) =>
@@ -323,7 +324,7 @@ export default function Navbar() {
                 key={link}
                 className="nav-link"
                 onClick={() => scrollToSection(link)}
-                style={{ color: navLinkColor }}
+                style={{ color: navLinkColor, fontSize: "14px", fontWeight: 600 }}
               >
                 {link}
               </button>
@@ -335,6 +336,8 @@ export default function Navbar() {
                 style={{
                   textDecoration: "none",
                   color: navLinkColor,
+                  fontSize: "14px",
+                  fontWeight: 600,
                 }}
               >
                 {link}
