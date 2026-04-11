@@ -3,17 +3,17 @@
 
 /* ─── CSS VARIABLES ─────────────────────────────────────────────────────── */
 :root {
-  /* ── Backgrounds — modern light theme ── */
-  --color-bg: #ffffff; /* clean white background */
-  --color-bg-alt: #f9f8f7; /* soft off-white for alternating sections */
-  --color-bg-card: #ffffff; /* clean white cards */
-  --color-bg-card-hover: #f5f5f5;
-  --color-bg-surface: #fafaf9; /* subtle surface color */
-  --color-bg-subtle: rgba(0, 0, 0, 0.04);
+  /* ── Backgrounds — dark theme ── */
+  --color-bg: #020103; /* dark background */
+  --color-bg-alt: #0a0815; /* dark alternate section */
+  --color-bg-card: #1a1535; /* dark card background */
+  --color-bg-card-hover: #251d45;
+  --color-bg-surface: #0f0a1f; /* dark surface color */
+  --color-bg-subtle: rgba(99, 102, 241, 0.05);
 
   /* ── Borders ── */
-  --color-border: rgba(0, 0, 0, 0.08);
-  --color-border-mid: rgba(0, 0, 0, 0.12);
+  --color-border: rgba(99, 102, 241, 0.15);
+  --color-border-mid: rgba(99, 102, 241, 0.2);
   --color-border-hover: rgba(99, 102, 241, 0.4);
 
   /* ── Brand — Modern Color Palette ── */
@@ -28,20 +28,20 @@
   --color-violet: #8b5cf6;
   --color-emerald: #10b981;
 
-  /* ── Text — dark for light backgrounds ── */
-  --color-text: #1f2937; /* dark gray for body text */
-  --color-text-strong: #000000; /* black for strong text */
-  --color-text-muted: #6b7280; /* medium gray */
-  --color-text-faint: #9ca3af; /* light gray for subtle text */
-  --color-text-dim: #d1d5db; /* very light gray */
+  /* ── Text — light for dark backgrounds ── */
+  --color-text: #f3f4f6; /* light gray for body text */
+  --color-text-strong: #ffffff; /* white for strong text */
+  --color-text-muted: #a0aec0; /* medium light gray */
+  --color-text-faint: #718096; /* light gray for subtle text */
+  --color-text-dim: #4a5568; /* dark gray */
   --font-display: "Cormorant Garamond", Georgia, serif;
 
   /* ── Gradients ── */
   --grad-gold: linear-gradient(135deg, #f59e0b, #fbbf24, #fcd34d);
   --grad-purple: linear-gradient(135deg, #6366f1, #4f46e5);
-  --grad-cta: linear-gradient(135deg, #f59e0b, #fbbf24);
-  --grad-hero: linear-gradient(180deg, #ffffff 0%, #f9f8f7 50%, #f3f3f3 100%);
-  --grad-card: linear-gradient(145deg, #ffffff, #f9f8f7);
+  --grad-cta: linear-gradient(135deg, #6366f1, #8b5cf6);
+  --grad-hero: linear-gradient(180deg, rgba(10, 8, 21, 0.8) 0%, rgba(25, 15, 50, 0.7) 50%, rgba(2, 1, 3, 0.95) 100%);
+  --grad-card: linear-gradient(145deg, rgba(30, 27, 75, 0.6), rgba(15, 10, 40, 0.8));
 
   /* ── Spacing ── */
   --section-py: 90px;
