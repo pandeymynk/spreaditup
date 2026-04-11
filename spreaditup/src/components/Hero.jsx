@@ -182,7 +182,7 @@ export default function Hero() {
             fontWeight: 400,
           }}
         >
-          Growth-focused marketing for brands that want more. Trusted by 4,500+
+          Growth-focused marketing for brands that want more. Trusted by 500+
           brands with an average 80% campaign success rate.*
         </p>
 
