@@ -39,7 +39,7 @@ function Logo() {
         src="/logo final.svg"
         alt="Spreaditup Logo"
         style={{
-          height: "44px",
+          height: "72px",
           width: "auto",
         }}
       />
