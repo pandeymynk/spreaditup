@@ -7,19 +7,14 @@ function Logo() {
   return (
     <Link
       to="/"
-      style={{
-        display: "inline-flex",
-        alignItems: "center",
-        marginBottom: 18,
-        textDecoration: "none",
-      }}
     >
       <img
-        src="/logo.png"
+        src="/logo.svg"
         alt="Spreaditup Logo"
         style={{
-          height: "48px",
-          width: "auto",
+          height: "auto",
+          width: "150px",
+          marginLeft: "-1.25rem",
         }}
       />
     </Link>

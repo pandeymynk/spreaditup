@@ -5,8 +5,8 @@
 
 export const CONTACT_INFO = {
   email: "contact@spreaditup.com",
-  phone: "6006296496",
-  phoneHref: "tel:6006296496",
+  phone: "9103626236",
+  phoneHref: "tel:9103626236",
   location: "Jammu, India",
 };
 
