@@ -18,7 +18,7 @@ const VALUES = [
 ];
 
 const TEAM = [
-  { emoji: '👨‍💼', name: 'Sawan Manhas', role: 'Founder & Strategist'   },
+  // { emoji: '👨‍💼', name: 'Sawan Manhas', role: 'Founder & Strategist'   },
   { emoji: '🎬', name: 'Creative Team',  role: 'Video & Content'         },
   { emoji: '📢', name: 'Ads Team',       role: 'Performance Marketing'   },
   { emoji: '🎨', name: 'Design Team',    role: 'Graphic & Brand Design'  },
@@ -91,8 +91,10 @@ export default function AboutUs() {
       <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit,minmax(240px,1fr))', gap: 14, marginBottom: 48 }}>
         {VALUES.map((v) => (
           <div key={v.title} className="card" style={{ padding: '22px 20px', borderLeft: `3px solid ${v.accent}` }}>
-            <div style={{ fontSize: 26, marginBottom: 10 }}>{v.icon}</div>
-            <div style={{ fontSize: 14, fontWeight: 900, color: '#fff', marginBottom: 6 }}>{v.title}</div>
+            <div style={{display: 'flex', alignItems: 'center'}}>
+              <div style={{ fontSize: 26, marginBottom: 10 }}>{v.icon}</div>
+              <div style={{ fontSize: 14, fontWeight: 900, color: '#fff', marginBottom: 6 }}>{v.title}</div>
+            </div>
             <p style={{ fontSize: 13, color: 'var(--color-text-faint)', lineHeight: 1.65, margin: 0 }}>{v.desc}</p>
           </div>
         ))}
@@ -106,6 +108,18 @@ export default function AboutUs() {
         </p>
       </div>
       <div className="team-grid">
+        {/* Sawan Manhas card with image */}
+        <div className="team-card">
+          <div className="team-avatar">
+            <img
+              src="/sawan.png"
+              alt="Sawan Manhas"
+              style={{ width: '100%', height: '100%', objectFit: 'cover', borderRadius: '50%' }}
+            />
+          </div>
+          <div className="team-name">Sawan Manhas</div>
+          <div className="team-role">Founder & CEO</div>
+        </div>
         {TEAM.map((m) => (
           <div key={m.name} className="team-card">
             <div className="team-avatar">{m.emoji}</div>

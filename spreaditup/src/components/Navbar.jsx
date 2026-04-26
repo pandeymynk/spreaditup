@@ -32,8 +32,6 @@ function Logo() {
         display: "flex",
         alignItems: "center",
         textDecoration: "none",
-        padding: "8px 0",
-        margin: "0 8px",
       }}
       aria-label="Spreaditup home"
     >
@@ -41,12 +39,9 @@ function Logo() {
         src="/logo.svg"
         alt="Spreaditup Logo"
         style={{
-          height: "70px",
-          width: "auto",
+          height: "auto",
+          width: "150px",
           objectFit: "contain",
-          display: "block",
-          filter:
-            "drop-shadow(0 0 10px rgba(124, 77, 255, 0.35)) drop-shadow(0 0 2px rgba(255, 255, 255, 0.16))",
         }}
       />
     </Link>
@@ -72,7 +67,7 @@ function CompanyDropdown({ linkColor }) {
         onClick={() => setOpen((o) => !o)}
         style={{
           display: "flex",
-          alignItems: "center",
+          alignItems: "space-between",
           gap: 4,
           color: linkColor,
         }}
@@ -302,7 +297,6 @@ export default function Navbar() {
       }}
     >
       <div
-        className="container"
         style={{
           display: "flex",
           alignItems: "center",
@@ -320,7 +314,6 @@ export default function Navbar() {
             gap: 26,
             alignItems: "center",
             justifyContent: "flex-start",
-            marginLeft: 24,
           }}
         >
           {HOME_LINKS.map((link) =>

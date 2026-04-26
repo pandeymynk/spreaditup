@@ -380,10 +380,10 @@ ol {
 .home-page .pricing-card .grad-gold,
 .home-page .result-card .grad-gold {
   background: linear-gradient(135deg, #8be9ff, #b38bff, #ff7ab6) !important;
-  -webkit-background-clip: text;
-  background-clip: text;
-  -webkit-text-fill-color: transparent;
-  color: transparent !important;
+  background-clip: text !important;
+  -webkit-background-clip: text !important;
+  /* -webkit-text-fill-color: transparent; */
+  /* color: transparent !important; */
 }
 
 .home-page .btn--outline {
